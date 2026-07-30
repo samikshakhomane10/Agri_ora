@@ -1,0 +1,38 @@
+.ui-table-container {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--surface);
+}
+
+.ui-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 14px;
+}
+
+.ui-table th {
+  background: var(--primary-soft);
+  color: var(--primary);
+  font-weight: 700;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.ui-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+}
+
+.ui-table tr:hover td {
+  background: rgba(0, 0, 0, 0.02);
+}
+
+.empty-td {
+  text-align: center;
+  color: var(--text-muted);
+  padding: 30px !important;
+}

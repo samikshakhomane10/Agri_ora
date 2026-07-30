@@ -1,0 +1,533 @@
+/* ==========================================
+   AGRIORA FARMER DASHBOARD - SCREENSHOT MATCH
+   ========================================== */
+
+.farmer-dash-wrapper {
+  max-width: 480px;
+  margin: 0 auto;
+  background: #f8faf8;
+  color: #1a1a1a;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", sans-serif;
+  min-height: 100vh;
+  padding-bottom: 90px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.08);
+  box-sizing: border-box;
+  position: relative;
+}
+
+/* 1. HEADER BAR */
+.farmer-dash-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  background: #ffffff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #edf2ed;
+}
+
+.dash-menu-icon {
+  background: none;
+  border: none;
+  font-size: 22px;
+  color: #222222;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.header-title {
+  font-size: 18px;
+  font-weight: 800;
+  color: #064e23;
+  margin: 0;
+}
+
+.farmer-avatar-btn img {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #e0e0e0;
+  cursor: pointer;
+}
+
+/* 2. MAIN DASHBOARD CONTENT */
+.farmer-dash-main {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* STAT CARDS */
+.farmer-stat-card {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 20px 24px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.03);
+  border: 1px solid #edf2ed;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.farmer-stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+}
+
+.card-top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.stat-icon-badge {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+
+.badge-green { background: #e8f5e9; }
+.badge-pink { background: #fce4ec; }
+.badge-mint { background: #e0f2f1; }
+.badge-red { background: #ffebee; }
+
+.badge-pill {
+  font-size: 11.5px;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 14px;
+}
+
+.pill-green {
+  background: #eef7e8;
+  color: #2e7d32;
+}
+
+.pill-grey {
+  background: #f0f0f0;
+  color: #666666;
+}
+
+.stat-label {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #666666;
+}
+
+.stat-value {
+  font-size: 28px;
+  font-weight: 800;
+  color: #111111;
+}
+
+/* CHARTS CARD */
+.farmer-chart-card {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 20px 24px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.03);
+  border: 1px solid #edf2ed;
+}
+
+.chart-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.chart-header h3 {
+  font-size: 17px;
+  font-weight: 800;
+  color: #111111;
+  margin: 0;
+}
+
+.year-dropdown {
+  background: #f2f5f3;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #333;
+  outline: none;
+}
+
+.bar-chart-visual {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  height: 180px;
+  padding-top: 10px;
+}
+
+.bar-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  height: 100%;
+  justify-content: flex-end;
+  flex: 1;
+}
+
+.bar-fill {
+  width: 28px;
+  background: #c2e2ca;
+  border-radius: 8px 8px 0 0;
+  transition: height 0.3s ease;
+}
+
+.bar-fill.active-bar {
+  background: #064e23;
+}
+
+.bar-column span {
+  font-size: 11.5px;
+  color: #666666;
+  font-weight: 600;
+}
+
+/* LINE CHART VISUAL */
+.chart-legend {
+  font-size: 12px;
+  color: #666666;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.legend-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.dot-green { background: #064e23; }
+.dot-dark { background: #4e3025; }
+
+.line-chart-visual {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.trend-svg {
+  width: 100%;
+  height: 100px;
+  overflow: visible;
+}
+
+.days-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: #777777;
+  font-weight: 600;
+}
+
+/* QUICK ACTIONS */
+.quick-actions-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.section-subheading {
+  font-size: 12px;
+  font-weight: 800;
+  color: #888888;
+  letter-spacing: 0.5px;
+}
+
+.action-cards-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.action-card {
+  border-radius: 24px;
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s ease;
+}
+
+.action-card:hover {
+  transform: translateY(-2px);
+}
+
+.dark-green-action {
+  background: #064e23;
+  color: #ffffff;
+}
+
+.dark-green-action h3 { color: #ffffff; margin: 0 0 2px 0; font-size: 17px; }
+.dark-green-action p { color: #d0f0c0; margin: 0; font-size: 13px; }
+
+.white-action {
+  background: #ffffff;
+  color: #111111;
+  border: 1px solid #edf2ed;
+}
+
+.white-action h3 { color: #111111; margin: 0 0 2px 0; font-size: 17px; }
+.white-action p { color: #666666; margin: 0; font-size: 13px; }
+
+.peach-action {
+  background: #fde4db;
+  color: #111111;
+}
+
+.peach-action h3 { color: #111111; margin: 0 0 2px 0; font-size: 17px; }
+.peach-action p { color: #775544; margin: 0; font-size: 13px; }
+
+.action-icon-wrapper {
+  font-size: 24px;
+}
+
+/* TOP PERFORMING PRODUCTS */
+.top-products-section {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 20px 24px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.03);
+  border: 1px solid #edf2ed;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.section-header h3 {
+  font-size: 17px;
+  font-weight: 800;
+  color: #111111;
+  margin: 0;
+}
+
+.view-analytics-btn {
+  background: none;
+  border: none;
+  color: #2e7d32;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.top-products-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.top-product-strip {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #f0f4f1;
+}
+
+.top-product-strip:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.product-thumb {
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.product-meta {
+  flex: 1;
+}
+
+.product-meta h4 {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: #111111;
+  margin: 0 0 2px 0;
+}
+
+.product-meta p {
+  font-size: 12px;
+  color: #777777;
+  margin: 0;
+}
+
+.product-price-meta {
+  text-align: right;
+}
+
+.product-price-meta strong {
+  display: block;
+  font-size: 15px;
+  font-weight: 800;
+  color: #111111;
+}
+
+.product-price-meta small {
+  font-size: 11.5px;
+  color: #2e7d32;
+  font-weight: 700;
+}
+
+/* CUSTOMER LOVE CARD */
+.customer-love-card {
+  background: #064e23;
+  color: #ffffff;
+  border-radius: 28px;
+  padding: 24px;
+  box-shadow: 0 10px 25px rgba(6, 78, 35, 0.25);
+}
+
+.love-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.love-card-header h3 {
+  font-size: 18px;
+  font-weight: 800;
+  margin: 0;
+}
+
+.reviews-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.review-box {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(4px);
+  border-radius: 16px;
+  padding: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.stars {
+  color: #bbf276;
+  font-size: 14px;
+  letter-spacing: 2px;
+  margin-bottom: 6px;
+}
+
+.review-box p {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #e8f5e9;
+  font-style: italic;
+  margin: 0 0 6px 0;
+}
+
+.review-box small {
+  font-size: 11.5px;
+  color: #bbf276;
+  font-weight: 600;
+}
+
+/* FIXED BOTTOM NAVIGATION BAR */
+.fixed-bottom-navbar {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 480px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  height: 66px;
+  border-top: 1px solid #edf2ed;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  z-index: 1000;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.04);
+}
+
+.nav-tab-item {
+  background: none;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  color: #777777;
+  cursor: pointer;
+  padding: 6px 12px;
+}
+
+.nav-tab-item.active {
+  color: #064e23;
+  font-weight: 800;
+}
+
+.tab-pill-active {
+  background: #bbf276;
+  color: #064e23;
+  padding: 6px 16px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 800;
+}
+
+.tab-icon {
+  font-size: 18px;
+}
+
+.tab-label {
+  font-size: 11px;
+}
+
+/* Desktop Responsiveness */
+@media (min-width: 768px) {
+  .farmer-dash-wrapper {
+    max-width: 100%;
+  }
+
+  .farmer-dash-main {
+    max-width: 1000px;
+    margin: 0 auto;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .quick-actions-section,
+  .top-products-section,
+  .customer-love-card {
+    grid-column: span 2;
+  }
+
+  .fixed-bottom-navbar {
+    max-width: 100%;
+  }
+}

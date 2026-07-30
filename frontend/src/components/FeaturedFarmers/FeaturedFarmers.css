@@ -1,0 +1,153 @@
+.farmers-section {
+  padding: 60px 36px;
+  background: #f4f9f5;
+}
+
+.farmers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 24px;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.farmer-card {
+  background: white;
+  border-radius: 20px;
+  padding: 24px 20px;
+  border: 1px solid #e0ece2;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.03);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.farmer-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 32px rgba(46, 125, 50, 0.12);
+  border-color: #a5d6a7;
+}
+
+.farmer-card-header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.verified-badge {
+  background: #e8f5e9;
+  color: #2e7d32;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 12px;
+  border: 1px solid #c8e6c9;
+}
+
+.farmer-rating {
+  font-size: 13px;
+  color: #f39c12;
+  font-weight: 600;
+}
+
+.farmer-avatar-container {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid #2e7d32;
+  margin-bottom: 14px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+}
+
+.farmer-avatar-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.farmer-name {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1b5e20;
+  margin-bottom: 4px;
+}
+
+.farmer-location {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 18px;
+}
+
+.farmer-stats-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 100%;
+  background: #f8fbf9;
+  padding: 12px;
+  border-radius: 14px;
+  margin-bottom: 20px;
+  border: 1px solid #e8f5e9;
+}
+
+.farmer-stat strong {
+  display: block;
+  font-size: 16px;
+  color: #2e7d32;
+}
+
+.farmer-stat small {
+  font-size: 11px;
+  color: #777;
+}
+
+.stat-divider {
+  width: 1px;
+  height: 24px;
+  background: #c8e6c9;
+}
+
+.farmer-card-actions {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  margin-top: auto;
+}
+
+.btn-visit-store {
+  flex: 1;
+  background: #388e3c;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.btn-visit-store:hover {
+  background: #1b5e20;
+}
+
+.btn-follow-farmer {
+  background: #e8f5e9;
+  color: #2e7d32;
+  border: 1px solid #c8e6c9;
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.btn-follow-farmer:hover {
+  background: #c8e6c9;
+}

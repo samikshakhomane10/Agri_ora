@@ -1,0 +1,181 @@
+/* ==========================================
+   AGRIORA HERO SECTION - PREVIOUS STEP RESTORE
+   ========================================== */
+
+.hero-section {
+  position: relative;
+  min-height: 82vh;
+  display: flex;
+  align-items: center;
+  background-image: url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1600");
+  background-size: cover;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  padding: 60px 50px;
+  box-sizing: border-box;
+}
+
+.hero-container {
+  position: relative;
+  z-index: 2;
+  max-width: 1240px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+/* LEFT SIDE TEXT */
+.hero-left {
+  flex: 1;
+  max-width: 650px;
+}
+
+.hero-title {
+  font-size: 64px;
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 20px;
+  letter-spacing: -1px;
+}
+
+.title-black {
+  color: #111111;
+  display: block;
+}
+
+.title-green {
+  color: #008a3c;
+  display: block;
+}
+
+.hero-subtext {
+  margin-bottom: 32px;
+}
+
+.hero-subtext p {
+  margin: 4px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #0d4715;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.6);
+}
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.btn-shop {
+  background: #0d8a43;
+  color: #ffffff;
+  padding: 14px 32px;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 6px 20px rgba(13, 138, 67, 0.35);
+  transition: all 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-shop:hover {
+  background: #0a7337;
+  transform: translateY(-2px);
+}
+
+.btn-explore {
+  background: #ffffff;
+  color: #0d8a43;
+  border: 2px solid #0d8a43;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: all 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-explore:hover {
+  background: #f1f8f3;
+  transform: translateY(-2px);
+}
+
+/* RIGHT SIDE CARD (AI ASSISTANT) */
+.hero-right {
+  flex-shrink: 0;
+  width: 290px;
+}
+
+.ai-assistant-card {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 24px 28px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  border: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+.ai-title-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.ai-title-icon {
+  font-size: 22px;
+}
+
+.ai-title-text {
+  font-size: 20px;
+  font-weight: 800;
+  color: #008a3c;
+}
+
+.ai-feature-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.ai-feature-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.item-icon {
+  font-size: 20px;
+}
+
+.item-text {
+  font-size: 15px;
+  font-weight: 600;
+  color: #333333;
+}
+
+@media (max-width: 992px) {
+  .hero-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .hero-title {
+    font-size: 42px;
+  }
+  .hero-right {
+    width: 100%;
+    max-width: 320px;
+  }
+}

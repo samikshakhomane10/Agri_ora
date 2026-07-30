@@ -1,0 +1,27 @@
+.error-state-box {
+  text-align: center;
+  padding: 48px 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  max-width: 480px;
+  margin: 40px auto;
+}
+
+.error-icon {
+  font-size: 42px;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.error-state-box h3 {
+  color: var(--text);
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.error-state-box p {
+  color: var(--text-muted);
+  font-size: 14px;
+  margin-bottom: 20px;
+}

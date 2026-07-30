@@ -1,0 +1,336 @@
+/* =========================
+COMMON
+========================= */
+
+* {
+  box-sizing: border-box;
+  }
+
+body {
+margin: 0;
+}
+
+/* =========================
+SPLASH SCREEN
+========================= */
+
+.splash-container {
+height: 100vh;
+width: 100%;
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+position: relative;
+overflow: hidden;
+}
+
+/* Background Overlay */
+
+.splash-overlay {
+position: absolute;
+inset: 0;
+background: rgba(0, 55, 25, 0.18);
+}
+
+/* Main Content */
+
+.splash-content {
+position: relative;
+z-index: 2;
+height: 100%;
+
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+
+text-align: center;
+}
+
+/* =========================
+BRAND
+========================= */
+
+.brand h1 {
+font-size: 3.8rem;
+color: #164f35;
+font-weight: 800;
+margin: 10px 0;
+}
+
+.brand h1 span {
+color: #55a947;
+}
+
+.brand p {
+color: #164f35;
+font-size: 18px;
+font-weight: 600;
+margin: 5px 0 35px;
+}
+
+/* =========================
+LOADING SECTION
+========================= */
+
+.loading-section {
+width: 260px;
+text-align: center;
+}
+
+.loading-bar {
+width: 100%;
+height: 7px;
+
+background: rgba(255, 255, 255, 0.55);
+border-radius: 10px;
+
+overflow: hidden;
+}
+
+.loading-progress {
+height: 100%;
+width: 0%;
+
+background: #218844;
+border-radius: 10px;
+
+animation: loading 3s linear forwards;
+}
+
+.loading-section p {
+color: white;
+font-size: 16px;
+font-weight: 600;
+margin-top: 18px;
+}
+
+/* Loading Animation */
+
+@keyframes loading {
+from {
+width: 0%;
+}
+
+to {
+width: 100%;
+}
+}
+
+/* =========================
+LANGUAGE SCREEN
+========================= */
+
+.language-screen {
+height: 100vh;
+width: 100%;
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+position: relative;
+overflow: hidden;
+}
+
+.language-overlay {
+position: absolute;
+inset: 0;
+background: rgba(220, 245, 190, 0.20);
+}
+
+.language-content {
+  position: relative;
+  z-index: 2;
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0 30px 80px;  /* हे add/change कर */
+
+  text-align: center;
+}
+
+/* Welcome */
+
+.welcome-text {
+color: #164f35;
+font-size: 22px;
+margin: 0 0 8px;
+font-family: cursive;
+}
+
+/* Logo */
+
+.language-logo {
+color: #164f35;
+font-size: 4.5rem;
+font-weight: 800;
+margin: 0;
+letter-spacing: -2px;
+}
+
+.language-logo span {
+color: #59a943;
+}
+
+/* Divider */
+
+.language-divider {
+color: #4d8f46;
+font-size: 24px;
+margin: 10px 0 18px;
+}
+
+.language-divider span {
+font-size: 28px;
+}
+
+/* Choose title */
+
+.choose-title {
+color: #164f35;
+font-size: 25px;
+margin: 0 0 25px;
+}
+
+/* =========================
+LANGUAGE CARDS
+========================= */
+
+.language-cards {
+display: flex;
+gap: 22px;
+justify-content: center;
+align-items: stretch;
+}
+
+.language-card {
+width: 165px;
+height: 230px;
+
+border: none;
+border-radius: 22px;
+
+background: rgba(245, 255, 220, 0.88);
+
+box-shadow: 0 8px 22px rgba(40, 90, 40, 0.25);
+
+cursor: pointer;
+
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+
+transition: 0.3s ease;
+}
+
+.language-card:hover {
+transform: translateY(-8px);
+}
+
+.language-card.selected {
+transform: translateY(-8px);
+box-shadow: 0 12px 28px rgba(35, 100, 45, 0.35);
+}
+
+/* Icons */
+
+.language-icon {
+font-size: 58px;
+margin-bottom: 12px;
+}
+
+/* Card Text */
+
+.language-card h3 {
+margin: 0;
+color: #164f35;
+font-size: 20px;
+}
+
+.language-card p {
+margin: 5px 0 12px;
+color: #164f35;
+font-size: 16px;
+}
+
+.language-card span {
+font-size: 17px;
+}
+
+.language-start-btn {
+  margin-top: 5px;
+
+  padding: 15px 48px;
+
+  border: none;
+  border-radius: 35px;
+
+  background: #218844;
+  color: white;
+
+  font-size: 19px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  box-shadow: 0 6px 15px rgba(25, 100, 45, 0.3);
+
+  transition: 0.3s ease;
+}
+
+.language-start-btn span {
+margin-left: 15px;
+font-size: 24px;
+}
+
+/* =========================
+RESPONSIVE
+========================= */
+
+@media (max-width: 700px) {
+
+.brand h1 {
+font-size: 3rem;
+}
+
+.brand p {
+font-size: 15px;
+}
+
+.loading-section {
+width: 220px;
+}
+
+.language-logo {
+font-size: 3rem;
+}
+
+.choose-title {
+font-size: 20px;
+}
+
+.language-cards {
+gap: 10px;
+}
+
+.language-card {
+width: 105px;
+height: 170px;
+}
+
+.language-icon {
+font-size: 38px;
+}
+
+.language-card h3 {
+font-size: 15px;
+}
+
+.language-card p {
+font-size: 13px;
+}
+}

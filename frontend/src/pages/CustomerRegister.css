@@ -1,0 +1,233 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.customer-register-page {
+  min-height: 100vh;
+  display: flex;
+  background-image: linear-gradient(rgba(0, 80, 30, 0.24), rgba(0, 80, 30, 0.24)),
+    url("https://images.unsplash.com/photo-1542838132-92c53300491e?w=1200");
+  background-size: cover;
+  background-position: center;
+}
+
+.customer-register-page .customer-image {
+  width: 50%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.customer-register-page .customer-image .overlay {
+  width: 100%;
+  padding: 60px;
+  background: rgba(0, 80, 30, 0.62);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.customer-register-page .customer-image .overlay h1 {
+  font-size: 44px;
+  margin-bottom: 20px;
+}
+
+.customer-register-page .customer-image .overlay p {
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 35px;
+}
+
+.customer-register-page .customer-image .feature-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.customer-register-page .customer-image .feature-grid div {
+  background: rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(10px);
+  padding: 18px;
+  border-radius: 16px;
+  font-size: 16px;
+}
+
+.customer-register-box {
+  width: 50%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  background: linear-gradient(135deg, #e8f5e9, #ffffff);
+}
+
+.customer-register-box h2 {
+  text-align: center;
+  color: #2e7d32;
+  margin-bottom: 20px;
+  font-size: 32px;
+}
+
+.customer-register-box form {
+  width: 380px;
+  max-width: 100%;
+}
+
+.form-group {
+  margin-bottom: 14px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.customer-register-box input {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  transition: all 0.2s ease-in-out;
+}
+
+.customer-register-box input:focus {
+  outline: none;
+  border: 1px solid #2e7d32;
+  box-shadow: 0 0 8px rgba(46, 125, 50, 0.24);
+}
+
+.customer-register-box input.input-error {
+  border-color: #d32f2f;
+  background-color: #fff8f8;
+}
+
+.password-group {
+  position: relative;
+}
+
+.toggle-password-btn {
+  position: absolute;
+  right: 14px;
+  top: 13px;
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 0;
+  user-select: none;
+}
+
+.field-error {
+  color: #d32f2f;
+  font-size: 12px;
+  margin-top: 4px;
+  margin-left: 4px;
+}
+
+.register-btn {
+  width: 100%;
+  padding: 16px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 30px;
+  background: #388e3c;
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.register-btn:hover:not(:disabled) {
+  background: #2e7d32;
+  box-shadow: 0 4px 12px rgba(46, 125, 50, 0.3);
+}
+
+.register-btn:disabled {
+  background: #a5d6a7;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.error-message {
+  width: 380px;
+  max-width: 100%;
+  background: #ffebee;
+  color: #c62828;
+  padding: 12px 16px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  border-left: 4px solid #d32f2f;
+  text-align: center;
+  font-size: 14px;
+}
+
+.success-message {
+  width: 380px;
+  max-width: 100%;
+  background: #e8f5e9;
+  color: #2e7d32;
+  padding: 12px 16px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  border-left: 4px solid #388e3c;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.login-link-container {
+  margin-top: 20px;
+  font-size: 15px;
+  color: #555;
+  text-align: center;
+}
+
+.login-link {
+  color: #2e7d32;
+  font-weight: 600;
+  text-decoration: none;
+  margin-left: 4px;
+}
+
+.login-link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+  .customer-register-page {
+    flex-direction: column;
+  }
+
+  .customer-register-page .customer-image,
+  .customer-register-box {
+    width: 100%;
+    min-height: auto;
+  }
+
+  .customer-register-page .customer-image {
+    height: 320px;
+  }
+
+  .customer-register-page .customer-image .overlay {
+    padding: 24px;
+  }
+
+  .customer-register-page .customer-image .overlay h1 {
+    font-size: 30px;
+  }
+
+  .customer-register-page .customer-image .feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .customer-register-box {
+    padding: 30px 20px;
+  }
+}

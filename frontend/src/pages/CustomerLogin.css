@@ -1,0 +1,367 @@
+/* ==========================================
+   AGRIORA CUSTOMER LOGIN - SCREENSHOT MATCH
+   ========================================== */
+
+.customer-login-wrapper {
+  max-width: 480px;
+  margin: 0 auto;
+  background: #f8faf8;
+  color: #1a1a1a;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", sans-serif;
+  min-height: 100vh;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.08);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+.customer-login-header {
+  padding: 18px 24px;
+  background: #ffffff;
+  border-bottom: 1px solid #edf2ed;
+}
+
+.login-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.tractor-icon {
+  font-size: 24px;
+}
+
+.logo-text {
+  font-size: 22px;
+  font-weight: 900;
+  color: #064e23;
+  letter-spacing: -0.5px;
+}
+
+/* MAIN CONTENT */
+.customer-login-main {
+  padding: 20px 20px 32px 20px;
+  flex: 1;
+}
+
+/* TOP ILLUSTRATION BANNER CARD */
+.illustration-banner-card {
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  margin-bottom: 24px;
+}
+
+.banner-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+/* LOGIN CARD CONTAINER */
+.login-card-container {
+  background: #ffffff;
+  border-radius: 28px;
+  padding: 32px 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  border: 1px solid #edf2ed;
+}
+
+.login-card-title {
+  font-size: 28px;
+  font-weight: 800;
+  color: #111111;
+  text-align: center;
+  margin-bottom: 6px;
+}
+
+.login-card-subtitle {
+  font-size: 14px;
+  color: #666666;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.login-error-alert {
+  background: #ffebee;
+  color: #c62828;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 10px 14px;
+  border-radius: 10px;
+  margin-bottom: 18px;
+  text-align: center;
+  border: 1px solid #ffcdd2;
+}
+
+/* FORM FIELDS */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.input-field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-align: left;
+}
+
+.input-field-group label {
+  font-size: 13px;
+  font-weight: 700;
+  color: #333333;
+}
+
+.input-with-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-left-icon {
+  position: absolute;
+  left: 14px;
+  font-size: 16px;
+  color: #888888;
+  pointer-events: none;
+}
+
+.input-with-icon input {
+  width: 100%;
+  padding: 14px 44px 14px 44px;
+  border-radius: 12px;
+  border: 1px solid #d0d7d1;
+  font-size: 14.5px;
+  color: #222222;
+  background: #ffffff;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input-with-icon input:focus {
+  border-color: #064e23;
+  box-shadow: 0 0 0 3px rgba(6, 78, 35, 0.12);
+}
+
+.password-toggle-btn {
+  position: absolute;
+  right: 14px;
+  background: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  color: #666666;
+  padding: 4px;
+}
+
+/* OPTIONS ROW */
+.options-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-top: -2px;
+}
+
+.remember-checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #444444;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.remember-checkbox-label input[type="checkbox"] {
+  accent-color: #064e23;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.forgot-link {
+  color: #064e23;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.forgot-link:hover {
+  text-decoration: underline;
+}
+
+/* BUTTONS */
+.btn-primary-login {
+  background: #043e1c;
+  color: #ffffff;
+  border: none;
+  padding: 16px 24px;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(4, 62, 28, 0.25);
+  transition: transform 0.2s ease, background 0.2s ease;
+  margin-top: 6px;
+}
+
+.btn-primary-login:hover {
+  background: #022b13;
+  transform: translateY(-1px);
+}
+
+.btn-primary-login:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.btn-back-selection {
+  background: #ffffff;
+  color: #043e1c;
+  border: 1.5px solid #043e1c;
+  padding: 14px 24px;
+  border-radius: 25px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.btn-back-selection:hover {
+  background: #f1f8f3;
+}
+
+/* DIVIDER */
+.or-divider {
+  position: relative;
+  text-align: center;
+  margin: 10px 0;
+}
+
+.or-divider::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: #e0e6e1;
+}
+
+.or-divider span {
+  position: relative;
+  background: #ffffff;
+  padding: 0 12px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #888888;
+}
+
+/* SOCIAL LOGIN */
+.social-login-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.social-btn {
+  background: #ffffff;
+  border: 1px solid #d0d7d1;
+  padding: 12px 16px;
+  border-radius: 14px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333333;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: background 0.2s ease;
+}
+
+.social-btn:hover {
+  background: #f8faf8;
+}
+
+/* REGISTER PROMPT */
+.register-prompt-row {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.register-prompt-row p {
+  font-size: 13.5px;
+  color: #444444;
+  margin: 0;
+}
+
+.register-link {
+  font-weight: 800;
+  color: #064e23;
+  text-decoration: none;
+}
+
+.register-link:hover {
+  text-decoration: underline;
+}
+
+/* FOOTER */
+.customer-login-footer {
+  padding: 32px 24px 24px 24px;
+  text-align: center;
+  background: #f1f6f2;
+  border-top: 1px solid #edf2ed;
+}
+
+.footer-logo-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 16px;
+  color: #064e23;
+  margin-bottom: 12px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.footer-links a {
+  font-size: 12px;
+  color: #555555;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.footer-links a:hover {
+  color: #064e23;
+}
+
+.copyright-text {
+  font-size: 12px;
+  color: #888888;
+  margin: 0;
+}
+
+/* Desktop Responsiveness */
+@media (min-width: 768px) {
+  .customer-login-wrapper {
+    max-width: 100%;
+  }
+
+  .customer-login-main {
+    max-width: 520px;
+    margin: 0 auto;
+    width: 100%;
+  }
+}

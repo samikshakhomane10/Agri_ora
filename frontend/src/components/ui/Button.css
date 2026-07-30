@@ -1,0 +1,89 @@
+.ui-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 600;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.25, 0.8, 0.25, 1);
+  outline: none;
+  border: 1px solid transparent;
+}
+
+.ui-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Variants */
+.ui-btn-primary {
+  background: var(--primary);
+  color: white;
+}
+
+.ui-btn-primary:hover:not(:disabled) {
+  background: var(--primary-dark);
+  transform: translateY(-1px);
+}
+
+.ui-btn-secondary {
+  background: var(--primary-soft);
+  color: var(--primary);
+  border-color: var(--border);
+}
+
+.ui-btn-secondary:hover:not(:disabled) {
+  background: var(--border);
+}
+
+.ui-btn-outline {
+  background: transparent;
+  color: var(--primary);
+  border-color: var(--primary);
+}
+
+.ui-btn-outline:hover:not(:disabled) {
+  background: var(--primary-soft);
+}
+
+.ui-btn-danger {
+  background: #e53935;
+  color: white;
+}
+
+.ui-btn-danger:hover:not(:disabled) {
+  background: #c62828;
+}
+
+/* Sizes */
+.ui-btn-sm {
+  padding: 6px 14px;
+  font-size: 13px;
+}
+
+.ui-btn-md {
+  padding: 10px 20px;
+  font-size: 15px;
+}
+
+.ui-btn-lg {
+  padding: 14px 28px;
+  font-size: 17px;
+}
+
+/* Loading Spinner */
+.spinner {
+  width: 14px;
+  height: 14px;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin 0.6s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

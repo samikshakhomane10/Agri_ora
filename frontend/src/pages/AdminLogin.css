@@ -1,0 +1,345 @@
+/* ==========================================
+   AGRIORA ADMIN LOGIN - SCREENSHOT MATCH
+   ========================================== */
+
+.admin-login-wrapper {
+  max-width: 480px;
+  margin: 0 auto;
+  background: #f8faf8;
+  color: #1a1a1a;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", sans-serif;
+  min-height: 100vh;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.08);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+.admin-login-header {
+  padding: 18px 24px;
+  background: #ffffff;
+  border-bottom: 1px solid #edf2ed;
+}
+
+.login-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.tractor-icon {
+  font-size: 24px;
+}
+
+.logo-text {
+  font-size: 22px;
+  font-weight: 900;
+  color: #064e23;
+  letter-spacing: -0.5px;
+}
+
+/* MAIN CONTENT */
+.admin-login-main {
+  padding: 20px 20px 32px 20px;
+  flex: 1;
+}
+
+/* TOP ILLUSTRATION BANNER CARD */
+.admin-banner-card {
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  margin-bottom: 24px;
+}
+
+.admin-banner-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+/* ADMIN CARD CONTAINER */
+.admin-card-container {
+  background: #ffffff;
+  border-radius: 28px;
+  padding: 32px 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  border: 1px solid #edf2ed;
+}
+
+.admin-card-title {
+  font-size: 28px;
+  font-weight: 800;
+  color: #064e23;
+  text-align: center;
+  margin-bottom: 8px;
+  letter-spacing: -0.5px;
+}
+
+.admin-card-subtitle {
+  font-size: 13.5px;
+  color: #555555;
+  text-align: center;
+  margin-bottom: 24px;
+  line-height: 1.5;
+}
+
+.admin-error-alert {
+  background: #ffebee;
+  color: #c62828;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 10px 14px;
+  border-radius: 10px;
+  margin-bottom: 18px;
+  text-align: center;
+  border: 1px solid #ffcdd2;
+}
+
+/* FORM FIELDS */
+.admin-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.input-field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-align: left;
+}
+
+.input-field-group label {
+  font-size: 13px;
+  font-weight: 700;
+  color: #333333;
+}
+
+.label-with-forgot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.forgot-link {
+  color: #064e23;
+  font-weight: 700;
+  font-size: 12.5px;
+  text-decoration: none;
+}
+
+.forgot-link:hover {
+  text-decoration: underline;
+}
+
+.input-with-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-left-icon {
+  position: absolute;
+  left: 14px;
+  font-size: 16px;
+  color: #888888;
+  pointer-events: none;
+}
+
+.input-with-icon input {
+  width: 100%;
+  padding: 14px 14px 14px 44px;
+  border-radius: 12px;
+  border: 1px solid #d0d7d1;
+  font-size: 14.5px;
+  color: #222222;
+  background: #ffffff;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input-with-icon input:focus {
+  border-color: #064e23;
+  box-shadow: 0 0 0 3px rgba(6, 78, 35, 0.12);
+}
+
+/* OPTIONS ROW */
+.options-row {
+  display: flex;
+  align-items: center;
+  font-size: 13px;
+}
+
+.remember-checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #444444;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.remember-checkbox-label input[type="checkbox"] {
+  accent-color: #064e23;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+/* BUTTONS */
+.btn-primary-admin {
+  background: #145228;
+  color: #ffffff;
+  border: none;
+  padding: 16px 24px;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(20, 82, 40, 0.25);
+  transition: transform 0.2s ease, background 0.2s ease;
+  margin-top: 6px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.btn-primary-admin:hover {
+  background: #0d3b1b;
+  transform: translateY(-1px);
+}
+
+.btn-primary-admin:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.btn-back-selection {
+  background: #ffffff;
+  color: #145228;
+  border: 1.5px solid #145228;
+  padding: 14px 24px;
+  border-radius: 25px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.btn-back-selection:hover {
+  background: #f1f8f3;
+}
+
+/* RESTRICTED ACCESS WARNING BOX */
+.restricted-access-box {
+  background: #f4f6f4;
+  border: 1px solid #e3e8e3;
+  border-radius: 12px;
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.restricted-access-box .info-icon {
+  color: #c62828;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.restricted-access-box p {
+  margin: 0;
+  font-size: 12.5px;
+  color: #555555;
+  line-height: 1.4;
+  text-align: left;
+}
+
+/* SECURITY TRUST BADGES */
+.security-badges-row {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 28px;
+  padding: 0 10px;
+}
+
+.badge-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.badge-icon {
+  font-size: 20px;
+  color: #064e23;
+}
+
+.badge-item span:last-child {
+  font-size: 10px;
+  font-weight: 800;
+  color: #666666;
+  letter-spacing: 0.5px;
+}
+
+/* FOOTER */
+.admin-login-footer {
+  padding: 32px 24px 24px 24px;
+  text-align: center;
+  background: #ffffff;
+  border-top: 1px solid #edf2ed;
+}
+
+.footer-title {
+  font-size: 16px;
+  font-weight: 800;
+  color: #064e23;
+  margin-bottom: 12px;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.footer-links a {
+  font-size: 12px;
+  color: #555555;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.footer-links a:hover {
+  color: #064e23;
+}
+
+.copyright-text {
+  font-size: 12px;
+  color: #888888;
+  margin: 0;
+}
+
+/* Desktop Responsiveness */
+@media (min-width: 768px) {
+  .admin-login-wrapper {
+    max-width: 100%;
+  }
+
+  .admin-login-main {
+    max-width: 520px;
+    margin: 0 auto;
+    width: 100%;
+  }
+}

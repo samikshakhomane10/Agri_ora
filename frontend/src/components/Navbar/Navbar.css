@@ -1,0 +1,132 @@
+/* ==========================================
+   AGRIORA NAVBAR - SCREENSHOT MATCHING (WHITE & GREEN)
+   ========================================== */
+
+.navbar-screenshot {
+  background: #ffffff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid #eef2f0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+  padding: 14px 40px;
+}
+
+.navbar-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* LOGO */
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.logo-sprout {
+  font-size: 28px;
+}
+
+.logo-text-agri {
+  font-size: 28px;
+  font-weight: 900;
+  color: #008a3c;
+  letter-spacing: -0.5px;
+}
+
+.logo-text-ora {
+  font-size: 28px;
+  font-weight: 900;
+  color: #111111;
+  letter-spacing: -0.5px;
+}
+
+/* MENU LINKS */
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-menu li {
+  font-size: 15px;
+  font-weight: 700;
+  color: #333333;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.nav-menu li:hover {
+  color: #008a3c;
+}
+
+/* ACTIONS */
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.cart-action-btn {
+  font-size: 15px;
+  font-weight: 700;
+  color: #008a3c;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: opacity 0.2s ease;
+}
+
+.cart-action-btn:hover {
+  opacity: 0.85;
+}
+
+.login-pill-btn {
+  background: #0d8a43;
+  color: #ffffff;
+  border: none;
+  padding: 10px 28px;
+  border-radius: 25px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 12px rgba(13, 138, 67, 0.25);
+}
+
+.login-pill-btn:hover {
+  background: #0a7337;
+  transform: translateY(-1px);
+}
+
+.profile-pill-btn {
+  background: #0d8a43;
+  color: #ffffff;
+  padding: 8px 22px;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media (max-width: 1024px) {
+  .nav-menu {
+    gap: 14px;
+  }
+  .nav-menu li {
+    font-size: 13px;
+  }
+  .navbar-screenshot {
+    padding: 12px 20px;
+  }
+}

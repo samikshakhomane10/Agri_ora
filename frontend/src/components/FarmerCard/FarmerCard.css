@@ -1,0 +1,159 @@
+.farmers{
+
+  padding:70px 80px;
+
+  text-align:center;
+
+  background:#f7fff9;
+
+}
+
+
+
+.farmers h2{
+
+  font-size:40px;
+
+  font-weight:800;
+
+}
+
+
+
+.farmers h2 span{
+
+  color:#0b7a39;
+
+}
+
+
+
+.farmers>p{
+
+  color:#666;
+
+  font-size:18px;
+
+  margin-bottom:40px;
+
+}
+
+
+
+
+.farmer-container{
+
+  display:grid;
+
+  grid-template-columns:repeat(3,1fr);
+
+  gap:30px;
+
+}
+
+
+
+.farmer-card{
+
+  background:white;
+
+  padding:30px;
+
+  border-radius:20px;
+
+  box-shadow:0 10px 30px rgba(0,0,0,0.1);
+
+  transition:.3s;
+
+}
+
+
+
+.farmer-card:hover{
+
+  transform:translateY(-10px);
+
+  box-shadow:0 15px 35px rgba(11,122,57,0.2);
+
+}
+
+
+
+.farmer-card img{
+
+  width:100px;
+
+  height:100px;
+
+  border-radius:50%;
+
+  object-fit:cover;
+
+}
+
+
+
+.farmer-card h3{
+
+  margin:15px 0;
+
+  color:#333;
+
+}
+
+
+
+.farmer-card p{
+
+  color:#666;
+
+}
+
+
+
+.farmer-card h4{
+
+  color:#0b7a39;
+
+}
+
+
+
+.farmer-card button{
+
+  margin-top:15px;
+
+  padding:12px 25px;
+
+  border:none;
+
+  border-radius:25px;
+
+  background:#0b7a39;
+
+  color:white;
+
+  cursor:pointer;
+
+}
+
+
+
+.farmer-card button:hover{
+
+  background:#095f2d;
+
+}
+
+
+
+
+@media(max-width:900px){
+
+.farmer-container{
+
+grid-template-columns:1fr;
+
+}
+
+}

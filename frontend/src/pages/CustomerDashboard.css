@@ -1,0 +1,453 @@
+/* ==========================================
+   AGRIORA CUSTOMER DASHBOARD - SCREENSHOT MATCH
+   ========================================== */
+
+.customer-dash-wrapper {
+  max-width: 480px;
+  margin: 0 auto;
+  background: #f7f9f7;
+  color: #1a1a1a;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", sans-serif;
+  min-height: 100vh;
+  padding-bottom: 90px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.08);
+  box-sizing: border-box;
+  position: relative;
+}
+
+/* 1. HEADER BAR */
+.customer-dash-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 20px;
+  background: #ffffff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #edf2ed;
+}
+
+.dash-menu-icon {
+  background: none;
+  border: none;
+  font-size: 22px;
+  color: #222222;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.dash-search-container {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  background: #f2f5f3;
+  border-radius: 25px;
+  padding: 8px 16px;
+  gap: 8px;
+  border: 1px solid #e5ebe6;
+}
+
+.dash-search-container .search-icon {
+  font-size: 14px;
+  color: #666666;
+}
+
+.dash-search-container input {
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 13.5px;
+  color: #222222;
+  width: 100%;
+}
+
+.dash-header-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.notification-bell-btn {
+  position: relative;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.notification-dot {
+  position: absolute;
+  top: 0;
+  right: -2px;
+  width: 7px;
+  height: 7px;
+  background: #d32f2f;
+  border-radius: 50%;
+  border: 1.5px solid #ffffff;
+}
+
+.user-avatar-btn img {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #e0e0e0;
+  cursor: pointer;
+}
+
+/* 2. MAIN DASHBOARD CONTENT */
+.customer-dash-main {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* STAT CARDS STACK */
+.stat-card {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 20px 24px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.03);
+  border: 1px solid #edf2ed;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+}
+
+.stat-card-header {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.stat-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #666666;
+}
+
+.stat-value {
+  font-size: 26px;
+  font-weight: 800;
+  color: #111111;
+}
+
+.stat-card-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.stat-subtext-green {
+  font-size: 13px;
+  font-weight: 700;
+  color: #2e7d32;
+  margin-top: 4px;
+  display: block;
+}
+
+.stat-side-icon {
+  font-size: 24px;
+  color: #2e7d32;
+}
+
+/* SEGMENTED PROGRESS BAR (ACTIVE ORDERS) */
+.segmented-progress-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.progress-segment {
+  height: 12px;
+  flex: 1;
+  border-radius: 4px;
+  background: #e2edd5;
+}
+
+.progress-segment.filled {
+  background: #4e7e17;
+}
+
+/* LINEAR PROGRESS BAR (CART TOTAL) */
+.linear-progress-bar {
+  height: 6px;
+  width: 100%;
+  background: #eef2ed;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-top: 4px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #1b5e20;
+  border-radius: 4px;
+}
+
+/* TIER BADGE PILL (TOTAL SAVINGS) */
+.tier-badge-pill {
+  background: #eef7e8;
+  color: #345811;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 10px 16px;
+  border-radius: 16px;
+  text-align: center;
+  margin-top: 4px;
+}
+
+/* SECTION: TODAY'S FRESH OFFERS */
+.offers-section {
+  margin-top: 10px;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.section-header h2 {
+  font-size: 18px;
+  font-weight: 800;
+  color: #111111;
+  margin: 0;
+}
+
+.view-all-link {
+  background: none;
+  border: none;
+  color: #2e7d32;
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.offers-scroll-grid {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+  scrollbar-width: none;
+}
+
+.offers-scroll-grid::-webkit-scrollbar {
+  display: none;
+}
+
+.offer-item-card {
+  min-width: 200px;
+  width: 200px;
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+  border: 1px solid #edf2ed;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.offer-badge-tag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #d32f2f;
+  color: #ffffff;
+  font-size: 9.5px;
+  font-weight: 800;
+  padding: 4px 8px;
+  border-radius: 12px;
+  z-index: 2;
+  letter-spacing: 0.5px;
+}
+
+.offer-img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  display: block;
+}
+
+.offer-details {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.offer-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: #111111;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.offer-farmer {
+  font-size: 11.5px;
+  color: #666666;
+  margin: 0;
+}
+
+.offer-price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  margin-top: 4px;
+}
+
+.current-price {
+  font-size: 15px;
+  font-weight: 800;
+  color: #2e7d32;
+}
+
+.original-price {
+  font-size: 11.5px;
+  color: #999999;
+  text-decoration: line-through;
+}
+
+.unit-label {
+  font-size: 11px;
+  color: #666666;
+}
+
+.add-to-cart-btn {
+  background: #064e23;
+  color: #ffffff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 12px;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background 0.2s ease;
+}
+
+.add-to-cart-btn:hover {
+  background: #033617;
+}
+
+/* FLOATING AI CHATBOT BUTTON */
+.floating-ai-chatbot-btn {
+  position: fixed;
+  bottom: 82px;
+  right: 20px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #064e23;
+  color: #ffffff;
+  border: none;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 24px rgba(6, 78, 35, 0.4);
+  cursor: pointer;
+  z-index: 99;
+  transition: transform 0.2s ease;
+}
+
+.floating-ai-chatbot-btn:hover {
+  transform: scale(1.08);
+}
+
+/* FIXED BOTTOM NAVIGATION BAR */
+.fixed-bottom-navbar {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 480px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  height: 66px;
+  border-top: 1px solid #edf2ed;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  z-index: 1000;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.04);
+}
+
+.nav-tab-item {
+  background: none;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  color: #777777;
+  cursor: pointer;
+  position: relative;
+  padding: 6px 12px;
+}
+
+.nav-tab-item.active {
+  color: #064e23;
+  font-weight: 800;
+}
+
+.tab-icon {
+  font-size: 20px;
+}
+
+.tab-label {
+  font-size: 11px;
+}
+
+.bottom-cart-badge {
+  position: absolute;
+  top: 2px;
+  right: 12px;
+  background: #d32f2f;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 800;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Desktop Responsiveness */
+@media (min-width: 768px) {
+  .customer-dash-wrapper {
+    max-width: 100%;
+  }
+
+  .customer-dash-main {
+    max-width: 1000px;
+    margin: 0 auto;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .offers-section {
+    grid-column: span 2;
+  }
+
+  .fixed-bottom-navbar {
+    max-width: 100%;
+  }
+}

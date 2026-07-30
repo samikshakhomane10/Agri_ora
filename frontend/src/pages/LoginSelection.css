@@ -1,0 +1,148 @@
+.login-container {
+  min-height: 100vh;
+
+  background: url("../assets/farm-bg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 40px;
+  position: relative;
+}
+
+/* 🔥 overlay */
+.login-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background: rgba(255, 255, 255, 0.35);
+  pointer-events: none; /* ✅ clicks fix */
+}
+
+/* content वर दिसायला */
+.login-header,
+.login-cards {
+  position: relative;
+  z-index: 1;
+}
+
+
+/* HEADER */
+.login-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.login-header h1 {
+  font-size: 42px;
+  color: #1b5e20;
+  margin-bottom: 10px;
+}
+
+.login-header p {
+  font-size: 18px;
+  color: #444;
+}
+
+
+/* CARDS */
+.login-cards {
+  display: flex;
+  gap: 35px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.login-card {
+  width: 300px;
+
+  background: rgba(255,255,255,0.6); /* 💎 glass */
+  backdrop-filter: blur(10px);
+
+  padding: 35px 25px;
+  border-radius: 25px;
+  text-align: center;
+
+  cursor: pointer;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+
+.login-card:hover {
+  transform: translateY(-12px) scale(1.03);
+}
+
+/* ICON */
+.icon {
+  font-size: 55px;
+  margin-bottom: 15px;
+}
+
+/* TEXT */
+.login-card h2 {
+  color: #2e7d32;
+}
+
+.login-card p {
+  color: #555;
+  line-height: 1.6;
+  height: 70px;
+}
+
+/* BUTTON */
+.login-card button {
+  margin-top: 20px;
+  padding: 12px 35px;
+
+  border: none;
+  border-radius: 25px;
+
+  background: linear-gradient(45deg, #2e7d32, #66bb6a);
+  color: white;
+
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-card button:hover {
+  transform: scale(1.05);
+}
+
+
+/* CARD COLORS */
+.farmer {
+  border-top: 6px solid #4caf50;
+}
+
+.customer {
+  border-top: 6px solid #ff9800;
+}
+
+.admin {
+  border-top: 6px solid #607d8b;
+}
+
+
+/* MOBILE */
+@media(max-width:768px) {
+
+  .login-header h1 {
+    font-size: 32px;
+  }
+
+  .login-cards {
+    flex-direction: column;
+  }
+
+  .login-card {
+    width: 280px;
+  }
+}
